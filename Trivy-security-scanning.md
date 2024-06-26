@@ -26,6 +26,8 @@ The code below configures the scan:
 
 ![Screenshot 2024-06-13 at 4 34 06 PM](https://github.com/CDCgov/dibbs-cloud/assets/150187231/eb478a63-e605-4f5d-9930-8beebe7bb293)
 
+1. The HIGH and CRITICAL items found need to be modified in order to pass the scan checks. 
+
 
 References: 
 - https://github.com/aquasecurity/trivy
