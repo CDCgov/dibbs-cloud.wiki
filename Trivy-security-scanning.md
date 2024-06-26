@@ -23,10 +23,14 @@ The code below configures the scan:
 
 
 ## How to read the results and next steps
+<img width="1267" alt="Screenshot 2024-06-26 at 12 38 21 PM" src="https://github.com/CDCgov/dibbs-cloud/assets/150187231/7d62ff50-4a97-4a48-9b9b-a3b2af3671fd">
 
-![Screenshot 2024-06-13 at 4 34 06 PM](https://github.com/CDCgov/dibbs-cloud/assets/150187231/eb478a63-e605-4f5d-9930-8beebe7bb293)
 
-1. The HIGH and CRITICAL items found need to be modified in order to pass the scan checks. 
+- The HIGH and CRITICAL items found need to be modified in order to pass the scan checks. 
+- Once the found items have been fixed the below screenshot is a successfully scan with no items found.
+
+
+<img width="1267" alt="Screenshot 2024-06-26 at 12 39 09 PM" src="https://github.com/CDCgov/dibbs-cloud/assets/150187231/3b03caf3-ea6d-45fa-be28-c4749657c0bb">
 
 
 References: 
